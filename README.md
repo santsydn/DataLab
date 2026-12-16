@@ -91,7 +91,7 @@ melalui repository GitHub dan tautan deployment berikut:
 
 Repository GitHub: (https://github.com/jovianarisw/DataLab)
 
-Aplikasi Web: [Masukkan tautan aplikasi setelah deployment]
+Aplikasi Web: (https://datalab-ponwptszciyjtnagdq7kps.streamlit.app/)
 
 
 # Anggota Kelompok dan Pembagian Tugas

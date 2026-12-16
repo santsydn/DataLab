@@ -6,7 +6,7 @@ import streamlit as st
 import ml_project as ml
 
 APP_NAME = "DataLab: Supervised & Unsupervised Learning"
-MEMBERS = [("Faya Syifa Nuraini", "24031030010", "Tugas"), ("Santang Sayidina Iqbar", "24031030012", "Home, Upload Data, Preprocessing, Penyusunan Kode"), ("Rizky Indra Setiawan", "24031030013", "Tugas"), ("Jovita Ananda Nariswari", "24031030020", "Tugas"), ("Yuyun Andini Susilowati", "24031030022", "Tugas")]
+MEMBERS = [("Faya Syifa Nuraini", "24031030010", "Tugas"), ("Santang Sayidina Iqbar", "24031030012", "Home, Upload Data, Preprocessing, Penyusunan Kode"), ("Rizky Indra Setiawan", "24031030013", "Tugas"), ("Jovita Ananda Nariswari", "24031030020", "README, Repository GitHub, Penyusunan Kode"), ("Yuyun Andini Susilowati", "24031030022", "Tugas")]
 
 st.set_page_config(page_title=APP_NAME, layout="wide")
 state = st.session_state
