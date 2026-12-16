@@ -53,7 +53,7 @@ def make_preprocessor(X):
         ("num", Pipeline([("impute", SimpleImputer(strategy="median")),
                           ("scale", StandardScaler())]), num),
         ("cat", Pipeline([("impute", SimpleImputer(strategy="most_frequent")),
-                          ("onehot", OneHotEncoder(handle_unknown="ignore"))]), cat),
+                          ("onehot", OneHotEncoder(handle_unknown="infrequent_if_exist", max_categories=20))]), cat),  # <- BARU
     ], sparse_threshold=0)
 
 
@@ -73,6 +73,8 @@ def run_supervised(df, target, features, task, algorithm, test_size=0.2, **param
         raise ValueError("Target regresi harus numerik.")
     if task == "classification" and not 2 <= y.nunique() <= 20:
         raise ValueError("Target klasifikasi harus punya 2-20 kelas.")
+    if task == "classification" and y.value_counts().min() < 2:  # <- BARU
+        raise ValueError("Setiap kelas minimal punya 2 data.")  # <- BARU
 
     models = {
         ("classification", "linear"): LogisticRegression,

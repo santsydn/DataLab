@@ -47,6 +47,8 @@ elif page == "Upload Data":
             df = pd.read_csv(file)
             if len(df) > ml.MAX_ROWS or df.empty:
                 raise ValueError("Jumlah baris harus 1 sampai 5.000.")
+            if df.shape[1] > 30:
+                raise ValueError("Jumlah variabel maksimal 30.")
             for c in df.select_dtypes(include="bool"):
                 df[c] = df[c].astype(str)
             for key in ("sup", "clu"):
@@ -70,7 +72,7 @@ elif page == "Supervised":
     task = "classification" if task_label == "Klasifikasi" else "regression"
     target = st.selectbox("Target", df.columns)
     features = st.multiselect("Fitur (maks. 30)", [c for c in df.columns if c != target], max_selections=30)
-    linear = "Logistic Regression" if task == "classification" else "Linear Regression"
+    linear = "Logistic Regression" if task == "classification" else "Ridge Regression"
     name = st.selectbox("Algoritma", [linear, "Random Forest"])
     params = {}
     if name == "Random Forest":
