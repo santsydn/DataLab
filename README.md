@@ -3,8 +3,8 @@ DataLab merupakan aplikasi berbasis Streamlit untuk melakukan analisis Machine L
 
 # Tujuan DataLab
 1. Memudahkan pengguna dalam menerapkan metode Supervised Learning dan Unsupervised Learning.
-2. Memudahkan analisis dengan algoritma dan paramtere yang sesuai.
-3. Menampilkan hasil analissi dalam bentuk yang mudah dipahami berupa tabel, metrik, dan visualisasi.
+2. Memudahkan analisis dengan algoritma dan parameter yang sesuai.
+3. Menampilkan hasil analisis dalam bentuk yang mudah dipahami berupa tabel, metrik, dan visualisasi.
 4. Memungkinkan pengguna menggunakan dataset yang berbeda tanpa harus mengubah kode program atau melakukan pemrograman ulang.
 
 # Fitur dan Algoritma DataLab
@@ -14,16 +14,19 @@ Pengguna dapat mengupload dataset dalam format CSV. Setelah data terupload akan 
 - Jumlah keseluruhan missing values.
 - Preview 20 baris pertama dataset.
 - Tipe data dan jumlah missing values setiap variabel.
+
 2. Supervised Learning
 Fitur ini digunakan untuk memodelkan berdasarkan variabel target yang ditentukan. Pengguna dapat memilih jenis kasus, variabel target, variabel fitur, algoritma, serta parameter model. Selain itu, pengguna juga dapat mengatur parameter algoritma dan proporsi data training serta testing.
 Pada Supervised Laerning tersedia algoritma:
 - Logistic Regression yang dapat digunakan untuk permasalahan klasifikasi.
 - Random Forest dapat digunakan untuk permasalahan klasifikasi maupun regresi.
+
 3. Unsupervised Learning
 Fitur ini untuk mengelompokkan data berdasarkan kemiripan karakteristik tanpa memerlukan variabel target. Algoritmanya:
 - K-Means yang dapat mengelompokkan data berdasarkan kedekatan terhadap pusat cluster.
 - Gaussian Mixture Model (GMM) dapat melakukan clustering dengan pendekatan distribusi probabilitas Gaussian.
 - DBSCAN yang dapat membentuk cluster berdasarkan kepadatan data dan dapat mengidentifikasi noise.
+  
 4. Result 
 Fitur ini digunakan untuk menampilkan hasil analisis yang telah dijalankan, berupa
 - Metrik evaluasi model.
@@ -34,14 +37,13 @@ Fitur ini digunakan untuk menampilkan hasil analisis yang telah dijalankan, beru
 
 # Syarat Penggunaan DataLab
 1. Memiliki Python, Library atau package yang tercantum pada file requirements.txt, dan browser untuk mengakses aplikasi sebelum dijalankan.
-2. Dataset yang digunakan berformat CSV dengan ukuran maksimal 5 MB, memiliki jumlah baris antara 1 sampai 5.000 bariis, dan memiliki maksimal 30 variabel fitur yang dipilih dalam satu analisis.
+2. Dataset yang digunakan berformat CSV dengan ukuran maksimal 5 MB, memiliki jumlah baris antara 1 sampai 5.000 baris, dan memiliki maksimal 30 variabel fitur yang dipilih dalam satu analisis.
 
 # Struktur Folder Proyek DataLab
 1. app.py sebagai file utama yang menjalankan aplikasi Streamlit dan mengatur tampilan serta interaksi pengguna.
 2. ml_project.py yang berisi fungsi pemrosesan data, pemodelan Machine Learning, evaluasi, dan visualisasi.
 3. requirements.txt yang berisi daftar library yang diperlukan untuk menjalankan aplikasi.
 4. README.md yang berisi deskripsi aplikasi dan petunjuk penggunaan.
-5. iris.csv yang merupakan contoh dataset yang dapat digunakan untuk mencoba aplikasi.
 
 # Instalasi dan Cara Menjalankan DataLab
 1. Unduh atau clone repository DataLab dari Github.
@@ -95,11 +97,11 @@ Aplikasi Web: (https://datalab-ponwptszciyjtnagdq7kps.streamlit.app/)
 
 
 # Anggota Kelompok dan Pembagian Tugas
-1. Faya Syifa Nuraini (24031030010) - Tugas
-2. Santang Sayidina Iqbar (24031030012) - Home, Upload Data, Preprocessing, Penyusunan Kode
-3. Rizky Indra Setiawan (24031030013) - Tugas
+1. Faya Syifa Nuraini (24031030010) - Penyusunan Kode, Revisi README, Penambahan Upload Data, Penambahan Desain
+2. Santang Sayidina Iqbar (24031030012) - Home, Upload Data, Preprocessing, Penyusunan Kode, Deployment
+3. Rizky Indra Setiawan (24031030013) - Testing, Debugging
 4. Jovita Ananda Nariswari (24031030020) - README, Repository GitHub, Penyusunan Kode
-5. Yuyun Andini Susilowati (24031030022) - Tugas
+5. Yuyun Andini Susilowati (24031030022) - Desain UI/UX, Home, dan Penyajian Hasil
 
 # Sumber dan Referensi
 Sebagian kode diadaptasi dari contoh resmi scikit-learn (BSD-3-Clause) dengan bantuan AI Claude dan ChatGPT.
